@@ -1,0 +1,439 @@
+{
+  "runId": "run-1775718490964",
+  "timestamp": "2026-04-09T07:08:10.964Z",
+  "tests": {
+    "[chromium] UI_Special_Control/Drag_Drop.spec.js::Drag and Drop Exp 1 @smoke": {
+      "testId": "[chromium] UI_Special_Control/Drag_Drop.spec.js::Drag and Drop Exp 1 @smoke",
+      "title": "Drag and Drop Exp 1 @smoke",
+      "file": "UI_Special_Control\\Drag_Drop.spec.js",
+      "status": "passed",
+      "duration": 9072,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Launch browser",
+          "duration": 374,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create context",
+          "duration": 15,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 224,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/selenium-playground/drag-and-drop-demo\"",
+          "duration": 2363,
+          "category": "pw:api"
+        },
+        {
+          "title": "Drag and drop",
+          "duration": 546,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for timeout",
+          "duration": 5032,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Close context",
+          "duration": 444,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_Training\\test-results\\UI_Special_Control-Drag_Drop-Drag-and-Drop-Exp-1-smoke-chromium\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chromium] UI_Special_Control__Drag_Drop.spec.js____Drag and Drop Exp 1 @smoke-trace-0.zip"
+        ],
+        "custom": []
+      }
+    },
+    "[chromium] UI_Test/OrangeHRM_AddUser.spec.js::test @smoke": {
+      "testId": "[chromium] UI_Test/OrangeHRM_AddUser.spec.js::test @smoke",
+      "title": "test @smoke",
+      "file": "UI_Test\\OrangeHRM_AddUser.spec.js",
+      "status": "passed",
+      "duration": 22730,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Create context",
+          "duration": 6,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 180,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/web/index.php/auth/login\"",
+          "duration": 2857,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Admin\" getByRole('textbox', { name: 'Username' })",
+          "duration": 443,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"admin123\" getByRole('textbox', { name: 'Password' })",
+          "duration": 31,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Login' })",
+          "duration": 77,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('link', { name: 'Admin' })",
+          "duration": 1033,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: ' Add' })",
+          "duration": 951,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('heading', { name: 'Admin' })",
+          "duration": 61,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('.oxd-icon.bi-caret-down-fill.oxd-select-text--arrow').first()",
+          "duration": 78,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('option', { name: 'Admin' })",
+          "duration": 98,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('div:nth-child(3) > .oxd-input-group > div:nth-child(2) > .oxd-select-wrapper > .oxd-select-text > .oxd-select-text--after > .oxd-icon')",
+          "duration": 88,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('option', { name: 'Enabled' })",
+          "duration": 100,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('textbox', { name: 'Type for hints...' })",
+          "duration": 80,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"a\" getByRole('textbox', { name: 'Type for hints...' })",
+          "duration": 26,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for timeout",
+          "duration": 5020,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Press \"ArrowDown\"",
+          "duration": 17,
+          "category": "pw:api"
+        },
+        {
+          "title": "Press \"Enter\"",
+          "duration": 13,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"JAYA784\" getByRole('textbox').nth(2)",
+          "duration": 25,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"admin123\" getByRole('textbox').nth(3)",
+          "duration": 28,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"admin123\" getByRole('textbox').nth(4)",
+          "duration": 24,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Save' })",
+          "duration": 90,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('img.oxd-userdropdown-img')",
+          "duration": 79,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('menuitem', { name: 'Logout' })",
+          "duration": 1358,
+          "category": "pw:api"
+        },
+        {
+          "title": "Close context",
+          "duration": 176,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_Training\\test-results\\UI_Test-OrangeHRM_AddUser-test-smoke-chromium\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chromium] UI_Test__OrangeHRM_AddUser.spec.js____test @smoke-trace-0.zip"
+        ],
+        "custom": []
+      }
+    },
+    "[chromium] ZeroBank_Test_PageObject/login_all_tcs_Calling_AbstractPage.spec.js::Execute all login scenarios from JSON = undefined": {
+      "testId": "[chromium] ZeroBank_Test_PageObject/login_all_tcs_Calling_AbstractPage.spec.js::Execute all login scenarios from JSON = undefined",
+      "title": "Execute all login scenarios from JSON = undefined",
+      "file": "ZeroBank_Test_PageObject\\login_all_tcs_Calling_AbstractPage.spec.js",
+      "status": "passed",
+      "duration": 14837,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Create context",
+          "duration": 9,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 198,
+          "category": "pw:api"
+        },
+        {
+          "title": "Close context",
+          "duration": 25,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create context",
+          "duration": 24,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 182,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/index.html\"",
+          "duration": 1891,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Click locator('#signin_button')",
+          "duration": 362,
+          "category": "pw:api"
+        },
+        {
+          "title": "Type \"username\" getByRole('textbox', { name: 'Login' })",
+          "duration": 87,
+          "category": "pw:api"
+        },
+        {
+          "title": "Type \"password\" locator('#user_password')",
+          "duration": 51,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('text=Sign in')",
+          "duration": 1506,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for load state \"networkidle\"",
+          "duration": 520,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/\"",
+          "duration": 440,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for load state \"networkidle\"",
+          "duration": 492,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByText('username')",
+          "duration": 125,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('link', { name: 'Logout' })",
+          "duration": 573,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for load state \"networkidle\"",
+          "duration": 498,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for load state \"load\"",
+          "duration": 1,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('#signin_button')",
+          "duration": 323,
+          "category": "pw:api"
+        },
+        {
+          "title": "Type \"username\" getByRole('textbox', { name: 'Login' })",
+          "duration": 55,
+          "category": "pw:api"
+        },
+        {
+          "title": "Type \"password1\" locator('#user_password')",
+          "duration": 45,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('text=Sign in')",
+          "duration": 548,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for load state \"networkidle\"",
+          "duration": 518,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/\"",
+          "duration": 270,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('#signin_button')",
+          "duration": 328,
+          "category": "pw:api"
+        },
+        {
+          "title": "Type \"username1\" getByRole('textbox', { name: 'Login' })",
+          "duration": 59,
+          "category": "pw:api"
+        },
+        {
+          "title": "Type \"password\" locator('#user_password')",
+          "duration": 41,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('text=Sign in')",
+          "duration": 546,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for load state \"networkidle\"",
+          "duration": 531,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/\"",
+          "duration": 275,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('#signin_button')",
+          "duration": 310,
+          "category": "pw:api"
+        },
+        {
+          "title": "Type \"username\" getByRole('textbox', { name: 'Login' })",
+          "duration": 42,
+          "category": "pw:api"
+        },
+        {
+          "title": "Type \"\" locator('#user_password')",
+          "duration": 14,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('text=Sign in')",
+          "duration": 531,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for load state \"networkidle\"",
+          "duration": 520,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/\"",
+          "duration": 264,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('#signin_button')",
+          "duration": 339,
+          "category": "pw:api"
+        },
+        {
+          "title": "Type \"\" getByRole('textbox', { name: 'Login' })",
+          "duration": 29,
+          "category": "pw:api"
+        },
+        {
+          "title": "Type \"password\" locator('#user_password')",
+          "duration": 36,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('text=Sign in')",
+          "duration": 518,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for load state \"networkidle\"",
+          "duration": 530,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/\"",
+          "duration": 268,
+          "category": "pw:api"
+        },
+        {
+          "title": "Close context",
+          "duration": 126,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_Training\\test-results\\ZeroBank_Test_PageObject-l-a90c1-enarios-from-JSON-undefined-chromium\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chromium] ZeroBank_Test_PageObject__login_all_tcs_Calling_AbstractPage.spec.js____Execute all login scenarios from JSON = undefined-trace-0.zip"
+        ],
+        "custom": []
+      }
+    }
+  }
+}

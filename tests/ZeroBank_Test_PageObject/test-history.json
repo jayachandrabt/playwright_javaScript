@@ -1,0 +1,54 @@
+{
+  "runs": [
+    {
+      "runId": "run-1775717983454",
+      "timestamp": "2026-04-09T06:59:43.454Z"
+    },
+    {
+      "runId": "run-1775717996154",
+      "timestamp": "2026-04-09T06:59:56.154Z"
+    }
+  ],
+  "tests": {
+    "[chromium] login_all_tcs_Calling_AbstractPage.spec.js::Execute all login scenarios from JSON = undefined": [
+      {
+        "passed": true,
+        "duration": 15666,
+        "timestamp": "2026-04-09T07:00:16.015Z",
+        "runId": "run-1775717996154",
+        "skipped": false,
+        "retry": 0
+      }
+    ]
+  },
+  "summaries": [
+    {
+      "runId": "run-1775717983454",
+      "timestamp": "2026-04-09T06:59:43.454Z",
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 132,
+      "passRate": 0
+    },
+    {
+      "runId": "run-1775717996154",
+      "timestamp": "2026-04-09T06:59:56.154Z",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 19861,
+      "passRate": 100
+    }
+  ],
+  "runFiles": {
+    "run-1775717983454": "./history-runs/run-1775717983454.json",
+    "run-1775717996154": "./history-runs/run-1775717996154.json"
+  }
+}

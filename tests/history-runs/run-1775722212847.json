@@ -1,0 +1,82 @@
+{
+  "runId": "run-1775722212847",
+  "timestamp": "2026-04-09T08:10:12.847Z",
+  "tests": {
+    "[chrome] UI_Test/OrangeHRM_Login.spec.js::test @fast": {
+      "testId": "[chrome] UI_Test/OrangeHRM_Login.spec.js::test @fast",
+      "title": "test @fast",
+      "file": "UI_Test\\OrangeHRM_Login.spec.js",
+      "status": "passed",
+      "duration": 35011,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Launch browser",
+          "duration": 301,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create context",
+          "duration": 20,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 300,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/web/index.php/auth/login\"",
+          "duration": 3682,
+          "category": "pw:api"
+        },
+        {
+          "title": "Pause",
+          "duration": 8304,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Fill \"Admin\" getByRole('textbox', { name: 'Username' })",
+          "duration": 2890,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"admin123\" getByRole('textbox', { name: 'Password' })",
+          "duration": 2108,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Login' })",
+          "duration": 1466,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('banner').getByRole('img', { name: 'profile picture' })",
+          "duration": 2594,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('menuitem', { name: 'Logout' })",
+          "duration": 4607,
+          "category": "pw:api"
+        },
+        {
+          "title": "Close context",
+          "duration": 3102,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_Training\\test-results\\UI_Test-OrangeHRM_Login-test-fast-chrome\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chrome] UI_Test__OrangeHRM_Login.spec.js____test @fast-trace-0.zip"
+        ],
+        "custom": []
+      }
+    }
+  }
+}

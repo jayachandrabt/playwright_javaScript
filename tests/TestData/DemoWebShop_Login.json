@@ -1,0 +1,32 @@
+[
+    {
+      "test_case": "TC1",
+      "name": "JA909097@yahoo.com", 
+      "password": "admin123",
+      "exp_result":"Log out"
+    },
+    { 
+        "test_case": "TC2",
+        "name": "JC99o9o9o9@yahoo.com", 
+        "password": "admin1234",
+        "exp_result":"No customer account found"
+      },
+      { 
+        "test_case": "TC3",
+        "name": "JK990@yahoo.com", 
+        "password": "AAA",
+        "exp_result":"The credentials provided are incorrect"
+      },
+          { 
+        "test_case": "TC4",
+        "name": "", 
+        "password": "admin1234",
+        "exp_result":"No customer account found"
+      },
+      { 
+        "test_case": "TC5",
+        "name": "JK990@yahoo.com", 
+        "password": "",
+        "exp_result":"The credentials provided are incorrect"
+      }
+  ]

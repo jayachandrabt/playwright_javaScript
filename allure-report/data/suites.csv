@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","10437","Drag and Drop Exp 1 @smoke","chrome","2026-04-09","passed","2026-04-09","","UI_Special_Control\Drag_Drop.spec.js","",""
+"","40641","Execute all login scenarios from JSON = undefined","chrome","2026-04-09","passed","2026-04-09","Login / Logout Flow @smoke","ZeroBank_Test_PageObject\login_all_tcs_Calling_AbstractPage.spec.js","",""
+"","40180","test @fast","chrome","2026-04-09","failed","2026-04-09","","UI_Test\OrangeHRM_Login.spec.js","",""
+"","67863","test @smoke","chrome","2026-04-09","failed","2026-04-09","","UI_Test\OrangeHRM_AddUser.spec.js","",""
